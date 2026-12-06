@@ -6,7 +6,7 @@
 
 **GitHub Repository Link:** https://github.com/shwetabhi10068ver/VoiceGuard-AI-Safety-Monitoring
 
-**Target Commit Hash:** [Final Git Commit SHA]
+**Target Commit Hash:** 4468db738a371c957959419124730f09286ede19
 
 ## 1. Problem Definition
 
