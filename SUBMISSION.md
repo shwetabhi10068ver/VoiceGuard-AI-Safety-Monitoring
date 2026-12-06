@@ -4,7 +4,7 @@
 
 **Institution & Roll Identifier:** VIT Bhopal University & 23BHI10068
 
-**GitHub Repository Link:** [Your GitHub Repository URL]
+**GitHub Repository Link:** https://github.com/shwetabhi10068ver/VoiceGuard-AI-Safety-Monitoring
 
 **Target Commit Hash:** [Final Git Commit SHA]
 
