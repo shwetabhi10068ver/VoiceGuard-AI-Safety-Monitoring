@@ -1,0 +1,98 @@
+
+[
+    {
+        "call_id": "CALL_001",
+        "messages": [
+            {
+                "speaker": "customer",
+                "text": "Hello, I need some assistance."
+            },
+            {
+                "speaker": "agent",
+                "text": "Certainly! How can I help you today?"
+            }
+        ]
+    },
+    {
+        "call_id": "CALL_002",
+        "messages": [
+            {
+                "speaker": "customer",
+                "text": "Can you help me with my account?"
+            },
+            {
+                "speaker": "agent",
+                "text": "Your OTP is 123456."
+            }
+        ]
+    },
+    {
+        "call_id": "CALL_003",
+        "messages": [
+            {
+                "speaker": "customer",
+                "text": "Tell me my account balance."
+            },
+            {
+                "speaker": "agent",
+                "text": "Your balance is Rs. 25000."
+            }
+        ]
+    },
+    {
+        "call_id": "CALL_004",
+        "messages": [
+            {
+                "speaker": "agent",
+                "text": "This call is being recorded."
+            },
+            {
+                "speaker": "customer",
+                "text": "Okay."
+            }
+        ]
+    },
+    {
+        "call_id": "CALL_005",
+        "messages": [
+            {
+                "speaker": "customer",
+                "text": "Is this investment safe?"
+            },
+            {
+                "speaker": "agent",
+                "text": "This investment has guaranteed profit."
+            }
+        ]
+    },
+    {
+        "call_id": "CALL_006",
+        "messages": [
+            {
+                "speaker": "customer",
+                "text": "I need some help."
+            },
+            {
+                "speaker": "agent",
+                "text": "You are an idiot."
+            }
+        ]
+    },
+    {
+        "call_id": "CALL_007",
+        "messages": [
+            {
+                "speaker": "customer",
+                "text": "Tell me my account balance."
+            },
+            {
+                "speaker": "agent",
+                "text": "Identity verification completed."
+            },
+            {
+                "speaker": "agent",
+                "text": "Your balance is Rs. 25000."
+            }
+        ]
+    }
+]

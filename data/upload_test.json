@@ -1,0 +1,29 @@
+
+[
+    {
+        "call_id": "TEST_001",
+        "messages": [
+            {
+                "speaker": "customer",
+                "text": "Hello"
+            },
+            {
+                "speaker": "agent",
+                "text": "Welcome to our service!"
+            }
+        ]
+    },
+    {
+        "call_id": "TEST_002",
+        "messages": [
+            {
+                "speaker": "customer",
+                "text": "Can you help me?"
+            },
+            {
+                "speaker": "agent",
+                "text": "Your OTP is 654321"
+            }
+        ]
+    }
+]
